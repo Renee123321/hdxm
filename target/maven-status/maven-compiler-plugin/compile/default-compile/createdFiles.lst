@@ -1,0 +1,10 @@
+com\hdxm\stockcrawler\exception\AuditException.class
+com\hdxm\stockcrawler\controller\StockController.class
+com\hdxm\stockcrawler\service\ScheduledTaskService.class
+com\hdxm\stockcrawler\exception\GlobalExceptionHandler.class
+com\hdxm\stockcrawler\service\ScheduledTaskService$StockCrawlJob.class
+com\hdxm\stockcrawler\model\Stock.class
+com\hdxm\stockcrawler\service\CrawlerService.class
+com\hdxm\stockcrawler\exception\CrawlerException.class
+com\hdxm\stockcrawler\service\AuditService.class
+com\hdxm\stockcrawler\StockCrawlerApplication.class
